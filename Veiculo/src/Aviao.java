@@ -1,0 +1,38 @@
+public class Aviao extends Veiculo{
+    private float altitudeMax;
+
+    public Aviao(){
+        super();
+    }
+
+    public Aviao(String marca, String modelo, float velocidade, float altitudeMax){
+        super(marca, modelo, velocidade);
+        this.altitudeMax = altitudeMax;
+    }
+
+    @Override
+    public void mover(){
+        System.out.println("Avião voando á " + this.velocidade + " km/m e " + this.altitudeMax + " metros");
+    }
+
+    @Override
+    public void abastecer(){
+        System.out.println("Abastecendo com querosene de aviação");
+    }
+
+    public float getAltitudeMax() {
+        return altitudeMax;
+    }
+
+    public void setAltitudeMax(float altitudeMax) {
+        this.altitudeMax = altitudeMax;
+    }
+
+    @Override
+    public String toString() {
+        return "Aviao{" +
+                super.toString() +
+                "altitudeMax=" + altitudeMax +
+                '}';
+    }
+}
